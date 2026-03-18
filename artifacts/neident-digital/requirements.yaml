@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "For stunning page transitions, scroll-triggered animations, and micro-interactions"
+  "zustand": "For simple global language state management (EN/ES toggle)"
+  "react-hook-form": "For robust contact form handling"
+  "@hookform/resolvers": "For contact form validation with Zod"
+  "zod": "For strict schema validation on the contact form"
+
+images:
+  - path: "artifacts/neident-digital/public/images/hero-bg.png"
+    description: "Abstract network background with deep dark blue and cyan gradients, glowing futuristic circuit lines, modern clean corporate tech style, subtle and elegant, 8k resolution"
+    aspect_ratio: "16:9"
+  - path: "artifacts/neident-digital/public/images/about-us.png"
+    description: "Modern bright corporate office with glass walls, subtle holographic blue data nodes floating in the air, professional business setting, photorealistic"
+    aspect_ratio: "16:9"
+
+notes:
+  - The application is a static Single Page Application (SPA).
+  - All content is bilingual and toggled client-side.
+  - Vercel configuration requires routing all paths to index.html.
